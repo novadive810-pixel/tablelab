@@ -1,0 +1,701 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Solo Cashflow &amp; Tax Reserve 2027 — Global Freelancer Edition | TableLab</title>
+<meta name="description" content="Track invoices in 12 currencies, set aside the right tax every quarter and see your annual P&amp;L on one live dashboard. Excel + Google Sheets.">
+<meta name="author" content="TableLab">
+<meta name="theme-color" content="#0B1B3A">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TableLab">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Solo Cashflow &amp; Tax Reserve 2027 — Global Freelancer Edition | TableLab">
+<meta property="og:description" content="Track invoices in 12 currencies, set aside the right tax every quarter and see your annual P&amp;L on one live dashboard. Excel + Google Sheets.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Solo Cashflow &amp; Tax Reserve 2027 — Global Freelancer Edition">
+<meta name="twitter:description" content="Track invoices in 12 currencies, set aside the right tax every quarter and see your annual P&amp;L on one live dashboard. Excel + Google Sheets.">
+<!-- After you deploy, uncomment and replace YOUR-DOMAIN with your live domain so canonical / social-card URLs resolve:
+<link rel="canonical" href="https://YOUR-DOMAIN/">
+<meta property="og:url" content="https://YOUR-DOMAIN/">
+<meta property="og:image" content="https://YOUR-DOMAIN/assets/global_cover_1280x720.png">
+-->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "name": "TableLab",
+      "email": "novadive810@gmail.com"
+    },
+    {
+      "@type": "Product",
+      "name": "Solo Cashflow & Tax Reserve 2027 — Global Freelancer Edition",
+      "description": "A ready-to-use multi-currency invoice, tax-reserve and P&L workbook for freelancers and solo agencies. 6 connected sheets, 12 currencies, 400 invoice rows + 400 expense rows, quarterly tax reserve estimator and annual P&L dashboard. Works in Microsoft Excel and Google Sheets.",
+      "brand": { "@type": "Brand", "name": "TableLab" },
+      "category": "Digital spreadsheet template",
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Solo",
+          "price": "19",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock",
+          "url": "https://buy.polar.sh/polar_cl_YN2ChgCDKDtZP4mO98fWRP5y35KhsLXz1AOCv0i5YO4"
+        },
+        {
+          "@type": "Offer",
+          "name": "Pro",
+          "price": "39",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock",
+          "url": "https://buy.polar.sh/polar_cl_aTG723Vv3d7qu5bo1LzMvlMWj5bakVqIQ90yD2kuoIO"
+        },
+        {
+          "@type": "Offer",
+          "name": "Agency",
+          "price": "49",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock",
+          "url": "https://buy.polar.sh/polar_cl_GUkszLT8XKaKtxujiOELhqivC2ywSpP6vzwm92UYshK"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --navy:#0b1b3a;
+  --navy-2:#13294f;
+  --ink:#16233a;
+  --muted:#52627d;
+  --bg:#f4f7fc;
+  --card:#ffffff;
+  --line:#dbe3ef;
+  --amber:#f6b93b;
+  --amber-2:#ffc954;
+  --teal:#128c7a;
+  --blue:#1d5fd0;
+  --radius:16px;
+  --maxw:1120px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--blue)}
+h1,h2,h3,h4{color:var(--navy);line-height:1.2}
+p{margin:0 0 1em}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 20px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--amber);color:var(--navy);font-weight:700;padding:10px 16px;border-radius:0 0 10px 0;z-index:100}
+.skip:focus{left:0}
+:focus-visible{outline:3px solid #2f7df6;outline-offset:2px;border-radius:4px}
+
+/* Header */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(11,27,58,.95);border-bottom:1px solid rgba(255,255,255,.08)}
+@supports (backdrop-filter:blur(8px)){.site-header{backdrop-filter:blur(8px)}}
+.header-inner{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 24px;min-height:64px;padding:10px 0}
+.brand{display:inline-flex;align-items:center;gap:8px;color:#fff;text-decoration:none;font-weight:800;font-size:1.18rem;letter-spacing:.01em}
+.brand-dot{width:11px;height:11px;border-radius:3px;background:var(--amber);display:inline-block;transform:rotate(45deg)}
+.nav{display:flex;flex-wrap:wrap;align-items:center;gap:6px 20px;font-size:.93rem}
+.nav a{color:#cfd9ea;text-decoration:none;padding:4px 0}
+.nav a:hover,.nav a:focus{color:#fff;text-decoration:underline}
+.nav a.nav-cta{background:var(--amber);color:var(--navy);font-weight:700;padding:7px 16px;border-radius:999px;text-decoration:none}
+.nav a.nav-cta:hover,.nav a.nav-cta:focus{background:var(--amber-2);text-decoration:none}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 22px;border-radius:12px;font-weight:700;text-decoration:none;font-size:1rem;line-height:1.2;border:1px solid transparent;transition:transform .12s ease,background-color .12s ease,box-shadow .12s ease}
+.btn:hover{transform:translateY(-1px)}
+.btn-amber{background:var(--amber);color:var(--navy);box-shadow:0 6px 20px rgba(246,185,59,.32)}
+.btn-amber:hover,.btn-amber:focus{background:var(--amber-2)}
+.btn-outline-light{border-color:rgba(255,255,255,.42);color:#fff;background:rgba(255,255,255,.05)}
+.btn-outline-light:hover,.btn-outline-light:focus{background:rgba(255,255,255,.14)}
+.btn-navy{background:var(--navy);color:#fff}
+.btn-navy:hover,.btn-navy:focus{background:var(--navy-2)}
+.btn-outline{border-color:var(--navy);color:var(--navy);background:#fff}
+.btn-outline:hover,.btn-outline:focus{background:#eaf0fa}
+.btn-block{display:flex;width:100%}
+
+/* Hero */
+.hero{background:radial-gradient(900px 520px at 88% 8%,rgba(37,99,235,.32),transparent 62%),linear-gradient(165deg,#0b1b3a 0%,#10264e 55%,#0b1b3a 100%);color:#fff;padding:64px 0 76px}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.badge{display:inline-block;background:var(--amber);color:var(--navy);font-weight:800;font-size:.78rem;letter-spacing:.09em;text-transform:uppercase;padding:6px 14px;border-radius:999px;margin-bottom:18px}
+.hero h1{color:#fff;font-size:clamp(2rem,4.6vw,3.15rem);margin:0 0 10px;letter-spacing:-.01em}
+.hero h1 .accent{color:var(--amber)}
+.hero .sub{font-size:clamp(1.05rem,1.9vw,1.3rem);color:#d7e2f5;font-weight:600;margin:0 0 14px}
+.hero .lead{font-size:1.04rem;color:#b9c8e0;max-width:560px;margin:0 0 26px}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:18px}
+.hero-note{font-size:.88rem;color:#9db0d0;margin:0;display:flex;flex-wrap:wrap;gap:4px 14px;padding:0;list-style:none}
+.hero-note li::before{content:"✓ ";color:#3dd6b5;font-weight:800}
+.hero-media{background:#fff;border-radius:18px;padding:10px;border:1px solid rgba(255,255,255,.18);box-shadow:0 28px 60px rgba(0,0,0,.45)}
+.hero-media img{border-radius:10px;width:100%}
+.hero-media figcaption{padding:10px 6px 4px;font-size:.8rem;color:#52627d;text-align:center}
+
+/* Sections */
+.section{padding:76px 0}
+.section-white{background:#fff}
+.section-head{max-width:760px;margin:0 auto 42px;text-align:center}
+.eyebrow{display:inline-block;font-size:.76rem;font-weight:800;letter-spacing:.13em;text-transform:uppercase;color:#1c5fc4;background:#e4eefd;padding:5px 12px;border-radius:999px;margin-bottom:14px}
+.section-head h2{font-size:clamp(1.65rem,3.2vw,2.3rem);margin:0 0 12px}
+.section-head p{color:var(--muted);margin:0;font-size:1.05rem}
+.section-head .small{margin-top:10px;font-size:.92rem}
+
+/* Cards */
+.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.grid-2{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:20px}
+.grid-4{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:24px}
+.card h3{margin:0 0 8px;font-size:1.12rem}
+.card p{margin:0;color:var(--muted);font-size:.96rem}
+.q-card .q-num{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;background:#e4eefd;color:#1c5fc4;font-weight:800;font-size:.95rem;margin-bottom:14px}
+.q-card h3{font-size:1.08rem}
+.q-card .answer{display:block;font-weight:700;color:var(--navy);margin-bottom:6px}
+
+/* Sheets */
+.sheets{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:20px}
+.sheet{background:#f7f9fd;border:1px solid var(--line);border-radius:14px;padding:22px}
+.sheet .num{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:9px;background:var(--navy);color:var(--amber);font-weight:800;font-size:.88rem;margin-bottom:12px}
+.sheet h3{margin:0 0 8px;font-size:1.1rem}
+.sheet p{margin:0;color:var(--muted);font-size:.94rem}
+.figure{max-width:960px;margin:46px auto 0}
+.figure img{width:100%;border-radius:14px;border:1px solid var(--line);box-shadow:0 16px 40px rgba(11,27,58,.12)}
+.figure figcaption{margin-top:10px;text-align:center;color:var(--muted);font-size:.88rem}
+
+/* Feature list */
+.feature{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px}
+.feature h3{margin:0 0 6px;font-size:1.02rem}
+.feature p{margin:0;color:var(--muted);font-size:.93rem}
+.feature .ico{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:9px;background:#e4eefd;color:#1c5fc4;font-weight:800;margin-bottom:12px;font-size:1rem}
+
+/* Lists */
+.check-list{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.check-list li{position:relative;padding-left:28px;color:var(--ink);font-size:.97rem}
+.check-list li::before{content:"✓";position:absolute;left:0;top:0;color:var(--teal);font-weight:800}
+.x-list{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.x-list li{position:relative;padding-left:28px;color:var(--ink);font-size:.97rem}
+.x-list li::before{content:"✕";position:absolute;left:0;top:0;color:#b4452f;font-weight:800}
+.panel{background:#fff;border:1px solid var(--line);border-radius:16px;padding:28px}
+.panel h3{margin:0 0 14px;font-size:1.25rem}
+.panel.halo{background:#f7f9fd}
+
+/* Steps */
+.steps{counter-reset:step;list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.steps li{counter-increment:step;position:relative;background:#fff;border:1px solid var(--line);border-radius:13px;padding:18px 20px 18px 66px}
+.steps li::before{content:counter(step);position:absolute;left:18px;top:18px;width:34px;height:34px;border-radius:50%;background:var(--navy);color:var(--amber);font-weight:800;display:flex;align-items:center;justify-content:center;font-size:.95rem}
+.steps li strong{display:block;color:var(--navy);font-size:1.02rem;margin-bottom:2px}
+.steps li span{color:var(--muted);font-size:.95rem}
+
+/* Pricing */
+.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;align-items:stretch}
+.plan{position:relative;background:#fff;border:1px solid var(--line);border-radius:18px;padding:30px 24px 26px;display:flex;flex-direction:column}
+.plan.featured{border:2px solid var(--amber);box-shadow:0 20px 44px rgba(11,27,58,.13)}
+.plan-badge{position:absolute;top:-14px;left:50%;transform:translateX(-50%);background:var(--amber);color:var(--navy);font-weight:800;font-size:.76rem;letter-spacing:.05em;text-transform:uppercase;padding:5px 14px;border-radius:999px;white-space:nowrap}
+.plan h3{margin:0 0 4px;font-size:1.28rem}
+.plan .price{font-size:2.5rem;font-weight:800;color:var(--navy);line-height:1.05;margin:10px 0 2px}
+.plan .price small{font-size:.9rem;font-weight:600;color:var(--muted)}
+.plan .tier-desc{color:var(--muted);font-size:.93rem;margin:8px 0 18px}
+.plan .check-list{margin-bottom:22px}
+.plan .btn{margin-top:auto}
+.plan-note{font-size:.86rem;color:var(--muted);text-align:center;margin:10px 0 0}
+.pay-note{margin:30px auto 0;max-width:860px;background:#f7f9fd;border:1px solid var(--line);border-radius:14px;padding:20px 24px;font-size:.93rem;color:var(--muted)}
+.pay-note p{margin:0 0 8px}
+.pay-note p:last-child{margin-bottom:0}
+.pay-note strong{color:var(--navy)}
+
+/* Facts table */
+.facts-wrap{max-width:860px;margin:44px auto 0}
+.facts{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:.95rem}
+.facts caption{text-align:left;font-weight:800;color:var(--navy);font-size:1.08rem;padding:0 0 12px}
+.facts th,.facts td{padding:13px 18px;text-align:left;vertical-align:top;border-top:1px solid var(--line)}
+.facts tr:first-child th,.facts tr:first-child td{border-top:0}
+.facts th{width:190px;color:var(--navy);font-weight:700;background:#f7f9fd;white-space:nowrap}
+.facts td{color:var(--ink)}
+
+/* FAQ */
+.faq{max-width:860px;margin:0 auto;display:grid;gap:12px}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:0 22px}
+.faq details[open]{border-color:#b9c9e4}
+.faq summary{cursor:pointer;font-weight:700;color:var(--navy);padding:18px 0;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:18px;font-size:1rem}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:1.5rem;font-weight:500;color:var(--blue);line-height:1;flex:none}
+.faq details[open] summary::after{content:"–"}
+.faq details h3{margin:0}
+.faq details h3 summary{font-size:1rem}
+.faq details p{margin:0 0 18px;color:var(--muted);font-size:.96rem}
+.faq details p:last-child{margin-bottom:20px}
+
+/* Policies */
+.policies{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:20px}
+.policy{background:#fff;border:1px solid var(--line);border-radius:14px;padding:24px}
+.policy h3{margin:0 0 10px;font-size:1.1rem;display:flex;align-items:center;gap:8px}
+.policy p{color:var(--muted);font-size:.93rem;margin:0 0 10px}
+.policy p:last-child{margin-bottom:0}
+.policy a{font-weight:700;word-break:break-word}
+.policy .tag{font-size:.7rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;background:#e4eefd;color:#1c5fc4;padding:3px 9px;border-radius:999px}
+
+/* Footer */
+.site-footer{background:var(--navy);color:#b9c8e0;padding:52px 0 36px;font-size:.92rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:32px;margin-bottom:30px}
+.footer-brand{color:#fff;font-weight:800;font-size:1.15rem;display:inline-flex;align-items:center;gap:8px;text-decoration:none;margin-bottom:10px}
+.site-footer h4{color:#fff;font-size:.86rem;letter-spacing:.08em;text-transform:uppercase;margin:0 0 12px}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.site-footer a{color:#cfd9ea;text-decoration:none}
+.site-footer a:hover,.site-footer a:focus{color:#fff;text-decoration:underline}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:22px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 24px;font-size:.83rem;color:#93a6c8}
+.footer-bottom p{margin:0}
+.footer-disclaimer{color:#93a6c8;font-size:.83rem;margin:12px 0 0;max-width:760px}
+
+/* Responsive */
+@media (max-width:960px){
+  .hero-grid{grid-template-columns:1fr;gap:36px}
+  .plans{grid-template-columns:1fr;max-width:520px;margin:0 auto}
+  .plan.featured{order:0}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:620px){
+  .section{padding:56px 0}
+  .hero{padding:44px 0 56px}
+  .facts th{width:auto;white-space:normal}
+  .facts tr{display:block;border-top:1px solid var(--line)}
+  .facts tr:first-child{border-top:0}
+  .facts th,.facts td{display:block;border-top:0}
+  .facts th{padding:12px 18px 2px}
+  .facts td{padding:2px 18px 12px}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-cta .btn{width:100%}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .btn{transition:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top" aria-label="TableLab home"><span class="brand-dot" aria-hidden="true"></span>TableLab</a>
+    <nav class="nav" aria-label="Primary">
+      <a href="#inside">What's inside</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+      <a href="#policies">Policies</a>
+      <a class="nav-cta" href="https://buy.polar.sh/polar_cl_aTG723Vv3d7qu5bo1LzMvlMWj5bakVqIQ90yD2kuoIO" target="_blank" rel="noopener">Buy Pro — $39</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">Excel + Google Sheets · 2027 Global Edition</span>
+        <h1 id="hero-title">Solo Cashflow &amp; Tax Reserve 2027 <span class="accent">— Global Freelancer Edition</span></h1>
+        <p class="sub">The multi-currency invoice, tax-reserve and P&amp;L workbook for freelancers and solo agencies.</p>
+        <p class="lead">You earned the money. Now make sure you keep it — and don't get surprised by a tax bill. Enter an invoice in any of 12 currencies and the workbook shows how much to move into your tax savings account this quarter, and what is actually left to pay yourself.</p>
+        <div class="hero-cta">
+          <a class="btn btn-amber" href="https://buy.polar.sh/polar_cl_aTG723Vv3d7qu5bo1LzMvlMWj5bakVqIQ90yD2kuoIO" target="_blank" rel="noopener">Buy Pro — $39</a>
+          <a class="btn btn-outline-light" href="#pricing">Compare all tiers</a>
+        </div>
+        <ul class="hero-note">
+          <li>One-time payment</li>
+          <li>Instant download</li>
+          <li>14-day refund for defective or missing files</li>
+        </ul>
+      </div>
+      <figure class="hero-media">
+        <img src="./assets/global_cover_1280x720.png" width="1280" height="720" fetchpriority="high" alt="Solo Cashflow &amp; Tax Reserve 2027 dashboard mock: revenue billed $87,528, net profit $76,701, tax reserve $23,777, profit margin 87.6%, monthly revenue versus expenses chart and quarterly tax reserve cards.">
+        <figcaption>Annual P&amp;L Dashboard — sample year included in the workbook.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section section-white" id="why" aria-labelledby="why-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Why this exists</span>
+        <h2 id="why-title">Three questions, answered every quarter</h2>
+        <p>Generic budgeting templates are not built for how freelancers actually get paid — EUR from one client, GBP from another, a KRW retainer, a CAD project, and taxes you have to save yourself. This workbook turns multi-currency freelance income into three clear answers.</p>
+      </div>
+      <div class="grid-3">
+        <div class="card q-card">
+          <span class="q-num" aria-hidden="true">1</span>
+          <h3><span class="answer">How much did I really bill and collect?</span></h3>
+          <p>One base currency, from up to 12 currencies. Pick the currency on each invoice and the FX rate, base amount, quarter and P&amp;L flags fill in automatically.</p>
+        </div>
+        <div class="card q-card">
+          <span class="q-num" aria-hidden="true">2</span>
+          <h3><span class="answer">How much should I move into my tax savings account right now?</span></h3>
+          <p>Income tax, social contributions and VAT / sales tax are calculated quarter by quarter from your own rates — and a loss quarter never produces a negative reserve.</p>
+        </div>
+        <div class="card q-card">
+          <span class="q-num" aria-hidden="true">3</span>
+          <h3><span class="answer">What is actually left for me to pay myself?</span></h3>
+          <p>Profit after reserve, on one live dashboard with 12 KPI cards, a monthly P&amp;L, expense mix and three live charts that update the moment you add an invoice or an expense.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="inside" aria-labelledby="inside-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">What's inside</span>
+        <h2 id="inside-title">Six connected sheets, one system</h2>
+        <p>Works in <strong>Microsoft Excel</strong> and <strong>Google Sheets</strong>. No macros, no add-ons, no monthly subscription. Blue cells are for you to type in, grey cells do the math, yellow rows show a worked example you can overwrite.</p>
+      </div>
+      <div class="sheets">
+        <article class="sheet">
+          <span class="num" aria-hidden="true">01</span>
+          <h3>Start Here</h3>
+          <p>5-minute setup, colour legend, rules of the road and the disclaimer.</p>
+        </article>
+        <article class="sheet">
+          <span class="num" aria-hidden="true">02</span>
+          <h3>Setup &amp; Currency</h3>
+          <p>Your business profile, base currency, monthly revenue goal, a 12-currency FX table (with source and date), your tax-reserve rates, editable dropdown lists and regional starting presets for the US, UK, EU, South Korea, Australia and Canada.</p>
+        </article>
+        <article class="sheet">
+          <span class="num" aria-hidden="true">03</span>
+          <h3>Income &amp; Invoices</h3>
+          <p>Up to 400 invoices: invoice #, issue / due / paid dates, client, region, currency, amount, automatic FX rate, amount in base, status (Draft / Sent / Paid / Void), days to pay, payment fee %, net received, quarter and month. Overdue invoices and missing FX rates are highlighted automatically.</p>
+        </article>
+        <article class="sheet">
+          <span class="num" aria-hidden="true">04</span>
+          <h3>Expenses</h3>
+          <p>Up to 400 expenses: date, vendor, category (10 editable categories), description, currency, amount, FX rate, base amount, deductible % (1 = 100%, 0.5 = 50%, 0 = 0%), deductible amount, payment method and receipt.</p>
+        </article>
+        <article class="sheet">
+          <span class="num" aria-hidden="true">05</span>
+          <h3>Tax Reserve Estimator</h3>
+          <p>Quarter-by-quarter and full-year table: gross income, cash collected, deductible expenses, net profit, income-tax reserve, social / self-employment reserve, other / local reserve, sales tax / VAT reserve, total reserve required, reserve set aside (you type what you actually moved), variance, coverage % and profit after reserve — plus an annual check and monthly / quarterly set-aside.</p>
+        </article>
+        <article class="sheet">
+          <span class="num" aria-hidden="true">06</span>
+          <h3>Annual P&amp;L Dashboard</h3>
+          <p>12 KPI cards (revenue billed, cash collected, outstanding, deductible expenses, net profit, profit margin, tax reserve required, owner's cash after reserve, average invoice, average days to pay, collection rate, goal attainment), a 12-month P&amp;L table, expenses by category and a quarterly summary — with 3 live charts.</p>
+        </article>
+      </div>
+      <figure class="figure">
+        <img src="./assets/global_preview_features_1280x720.png" width="1280" height="720" loading="lazy" decoding="async" alt="What's inside: six connected sheets — Start Here, Setup &amp; Currency, Income &amp; Invoices, Expenses, Tax Reserve Estimator and Annual P&amp;L Dashboard — included in the workbook.">
+        <figcaption>The six-sheet structure — one workbook for multi-currency invoicing, tax reserves and annual P&amp;L.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section section-white" id="features" aria-labelledby="features-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Built for speed</span>
+        <h2 id="features-title">Everything that makes it fast to use</h2>
+        <p>No spreadsheet expertise needed — open it, follow the blue cells, and the math takes care of itself.</p>
+      </div>
+      <div class="grid-4">
+        <article class="feature">
+          <span class="ico" aria-hidden="true">12</span>
+          <h3>12 currencies pre-loaded</h3>
+          <p>USD, EUR, GBP, CAD, AUD, JPY, KRW, CHF, SGD, INR, AED and SEK — with editable rates and the date and source of each sample rate.</p>
+        </article>
+        <article class="feature">
+          <span class="ico" aria-hidden="true">▾</span>
+          <h3>Dropdowns everywhere</h3>
+          <p>Status, region, currency, category and payment method — so your data stays clean enough for the charts.</p>
+        </article>
+        <article class="feature">
+          <span class="ico" aria-hidden="true">ƒ</span>
+          <h3>Live formulas, not pasted numbers</h3>
+          <p>SUMIFS, INDEX/MATCH, IF/ROUND — 5,800+ formula cells, tested to zero errors across 10,900+ recalculated cells.</p>
+        </article>
+        <article class="feature">
+          <span class="ico" aria-hidden="true">400</span>
+          <h3>400 invoice + 400 expense rows</h3>
+          <p>A full year for most solo businesses. Insert a row inside the table to add more.</p>
+        </article>
+        <article class="feature">
+          <span class="ico" aria-hidden="true">◧</span>
+          <h3>Named ranges &amp; colour coding</h3>
+          <p>Blue = input, grey = formula, green = key output, yellow = sample data.</p>
+        </article>
+        <article class="feature">
+          <span class="ico" aria-hidden="true">★</span>
+          <h3>A sample year included</h3>
+          <p>25 invoices and 29 expenses across 12 currencies, so you can see the finished dashboard before entering a single number. Overwrite or delete it when you start.</p>
+        </article>
+        <article class="feature">
+          <span class="ico" aria-hidden="true">⇄</span>
+          <h3>Excel &amp; Google Sheets</h3>
+          <p>Native <code>.xlsx</code> workbook. In Google Sheets: File → Import → Upload the <code>.xlsx</code>. Formulas, dropdowns, colours and charts carry over.</p>
+        </article>
+        <article class="feature">
+          <span class="ico" aria-hidden="true">✓</span>
+          <h3>No macros, no add-ins, no subscription</h3>
+          <p>Your data stays in your own file. Nothing to install, nothing to renew.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="who" aria-labelledby="who-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Who it's for</span>
+        <h2 id="who-title">A good fit — and an honest "not for you"</h2>
+      </div>
+      <div class="grid-2">
+        <div class="panel">
+          <h3>Who it's for</h3>
+          <ul class="check-list">
+            <li>Freelancers, consultants, designers, developers and coaches who invoice clients in more than one currency.</li>
+            <li>Solo agencies and 1–5 person studios that need a simple cashflow and tax-reserve view.</li>
+            <li>Self-employed people who pay quarterly taxes or make self-managed tax payments and want a disciplined "set-aside" number.</li>
+            <li>Bookkeepers who want a clean, client-ready template.</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3>Who it's not for</h3>
+          <ul class="x-list">
+            <li>Businesses that need double-entry bookkeeping, payroll or statutory accounts.</li>
+            <li>Anyone who wants the software to file a tax return. This is a planning and bookkeeping workbook — not tax advice.</li>
+            <li>Large teams with ERP or accounting-software workflows.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-white" id="how" aria-labelledby="how-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">How it works</span>
+        <h2 id="how-title">Set up in 5 minutes</h2>
+        <p>Five steps from a blank workbook to your first quarterly reserve number.</p>
+      </div>
+      <ol class="steps">
+        <li><strong>Setup &amp; Currency</strong><span>Type your business name, base currency, monthly goal and your tax-reserve percentages (start from a preset).</span></li>
+        <li><strong>Income &amp; Invoices</strong><span>Log each invoice. Pick the currency; FX rate, base amount, quarter and P&amp;L flags fill in automatically.</span></li>
+        <li><strong>Expenses</strong><span>Log business costs and their deductible share.</span></li>
+        <li><strong>Tax Reserve Estimator</strong><span>Look at "Total reserve required" each quarter, then enter what you actually moved to your tax savings account in "Reserve set aside".</span></li>
+        <li><strong>Annual P&amp;L Dashboard</strong><span>Read your profit, margin, reserve and safe-to-spend cash. Done.</span></li>
+      </ol>
+
+      <div class="panel halo" style="margin-top:28px">
+        <h3>What you get</h3>
+        <ul class="check-list">
+          <li><strong>1 × Excel workbook</strong> (<code>solo_cashflow_tax_2027_global.xlsx</code>) — 6 sheets, works in Microsoft Excel (desktop, 2016+) and imports cleanly into Google Sheets (File → Import → Upload .xlsx).</li>
+          <li><strong>Free 2027 tax-year structure</strong> — one workbook per year; change the year cell to roll the labels forward.</li>
+          <li><strong>Instant download</strong> after checkout — your receipt and download link arrive by email.</li>
+          <li><strong>Priority email support</strong> (Pro and Agency) — replies within 2 business days.</li>
+        </ul>
+        <p class="plan-note" style="text-align:left;margin-top:14px">All three tiers include the same workbook file. They differ in licence scope, future-edition updates and support — see the tier details below.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="pricing" aria-labelledby="pricing-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Pricing</span>
+        <h2 id="pricing-title">One-time price. No subscription.</h2>
+        <p>Prices in USD. Every tier is a one-time purchase of the 2027 Global Edition workbook, delivered instantly after checkout.</p>
+      </div>
+
+      <div class="plans">
+        <article class="plan" aria-labelledby="plan-solo">
+          <h3 id="plan-solo">Solo</h3>
+          <p class="price">$19 <small>one-time</small></p>
+          <p class="tier-desc">The 2027 workbook (Excel + Google Sheets) for one business and one user.</p>
+          <ul class="check-list">
+            <li>1 business, 1 user</li>
+            <li>12 currencies, 400 invoices + 400 expenses</li>
+            <li>Quarterly tax reserve estimator</li>
+            <li>Annual P&amp;L dashboard</li>
+            <li>2027 edition</li>
+            <li>Email support</li>
+          </ul>
+          <a class="btn btn-outline btn-block" href="https://buy.polar.sh/polar_cl_YN2ChgCDKDtZP4mO98fWRP5y35KhsLXz1AOCv0i5YO4" target="_blank" rel="noopener">Buy Solo — $19</a>
+        </article>
+
+        <article class="plan featured" aria-labelledby="plan-pro">
+          <span class="plan-badge">Recommended</span>
+          <h3 id="plan-pro">Pro</h3>
+          <p class="price">$39 <small>one-time</small></p>
+          <p class="tier-desc">Everything in Solo, plus unlimited personal businesses and tax years, the 2028 edition update free, and priority email support (2 business days).</p>
+          <ul class="check-list">
+            <li>Everything in Solo</li>
+            <li>Unlimited personal businesses and tax years</li>
+            <li>Free 2028 edition update</li>
+            <li>Priority email support — replies within 2 business days</li>
+          </ul>
+          <a class="btn btn-amber btn-block" href="https://buy.polar.sh/polar_cl_aTG723Vv3d7qu5bo1LzMvlMWj5bakVqIQ90yD2kuoIO" target="_blank" rel="noopener">Buy Pro — $39</a>
+        </article>
+
+        <article class="plan" aria-labelledby="plan-agency">
+          <h3 id="plan-agency">Agency</h3>
+          <p class="price">$49 <small>one-time</small></p>
+          <p class="tier-desc">Everything in Pro, plus a commercial licence for up to 10 client businesses (or a team of up to 5), and free 2028 + 2029 edition updates.</p>
+          <ul class="check-list">
+            <li>Everything in Pro</li>
+            <li>Commercial licence — up to 10 client businesses or a team of up to 5</li>
+            <li>Free 2028 + 2029 edition updates</li>
+            <li>Priority email support — replies within 2 business days</li>
+          </ul>
+          <a class="btn btn-outline btn-block" href="https://buy.polar.sh/polar_cl_GUkszLT8XKaKtxujiOELhqivC2ywSpP6vzwm92UYshK" target="_blank" rel="noopener">Buy Agency — $49</a>
+        </article>
+      </div>
+
+      <div class="pay-note">
+        <p><strong>How payment works.</strong> Checkout is securely handled by <strong>Polar</strong> as merchant of record. All prices are in USD and charged as a one-time payment — no subscription, no recurring billing. Any sales tax or VAT on your purchase is collected and remitted by Polar.</p>
+        <p><strong>Delivery.</strong> This is a digital product: right after checkout you receive a receipt by email with your download link for the <code>.xlsx</code> workbook. Refer to the <a href="#refund">Refund Policy</a> for the 14-day defective / non-delivery refund.</p>
+      </div>
+
+      <div class="facts-wrap">
+        <table class="facts">
+          <caption>Product details at a glance</caption>
+          <tbody>
+            <tr><th scope="row">Seller</th><td>TableLab</td></tr>
+            <tr><th scope="row">Product</th><td>Solo Cashflow &amp; Tax Reserve 2027 — Global Freelancer Edition — a digital Excel workbook (<code>.xlsx</code>, 6 sheets) that also opens in Google Sheets</td></tr>
+            <tr><th scope="row">Pricing</th><td>Solo $19 · Pro $39 · Agency $49 (USD, one-time payment, no subscription)</td></tr>
+            <tr><th scope="row">Checkout</th><td>Polar (buy.polar.sh checkout links on this page) — Polar is the merchant of record</td></tr>
+            <tr><th scope="row">Delivery</th><td>Instant digital download after checkout; receipt and download link sent by email</td></tr>
+            <tr><th scope="row">Refunds</th><td>14 days for defective, incomplete or non-delivered files — see <a href="#refund">Refund Policy</a></td></tr>
+            <tr><th scope="row">Support</th><td><a href="mailto:novadive810@gmail.com">novadive810@gmail.com</a></td></tr>
+            <tr><th scope="row">Nature of product</th><td>Bookkeeping and planning workbook — not tax, legal or accounting advice</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-white" id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">Frequently asked questions</h2>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>Does it work in Google Sheets?</summary>
+          <p>Yes. Open Google Sheets → File → Import → Upload the <code>.xlsx</code>. Formulas, dropdowns, colours and charts carry over. Excel is the native format.</p>
+        </details>
+        <details>
+          <summary>Does it calculate my exact taxes?</summary>
+          <p>No. It estimates a <strong>tax reserve</strong> — the amount to set aside from your own effective rates. You enter the rates; the workbook does the quarter-by-quarter math and tracks what you've set aside.</p>
+        </details>
+        <details>
+          <summary>Which countries does it support?</summary>
+          <p>Anywhere. The engine is jurisdiction-agnostic; the presets for the US, UK, EU, South Korea, Australia and Canada are illustrative starting points only. Confirm your rates with a local tax professional.</p>
+        </details>
+        <details>
+          <summary>What about VAT / sales tax?</summary>
+          <p>There is a separate "Sales tax / VAT set-aside" rate applied to gross revenue. Leave it at 0 if a merchant of record (Polar, Gumroad, Paddle, Lemon Squeezy, etc.) collects and remits tax for you.</p>
+        </details>
+        <details>
+          <summary>How do I handle invoices in other currencies?</summary>
+          <p>Pick the currency from the dropdown. The rate comes from the currency table (1 unit of foreign currency = X base currency). To lock the rate you actually received, type it over the grey formula.</p>
+        </details>
+        <details>
+          <summary>How many invoices and expenses can I track?</summary>
+          <p>400 invoice rows and 400 expense rows. To add more, insert rows inside the table so the formulas and dropdowns copy down. To add a currency, insert a row inside the currency table.</p>
+        </details>
+        <details>
+          <summary>Can I use it for more than one business?</summary>
+          <p>Solo: one business, one user. Pro: unlimited personal businesses and tax years. Agency: commercial use for up to 10 client businesses or a team of up to 5 people.</p>
+        </details>
+        <details>
+          <summary>Which tier should I choose?</summary>
+          <p>Start with <strong>Solo</strong> if you need the 2027 workbook for one business and one user. <strong>Pro</strong> is the recommended pick: it adds unlimited personal businesses and tax years, the free 2028 edition update and priority email support. <strong>Agency</strong> adds a commercial licence for up to 10 client businesses (or a team of up to 5) and free 2028 + 2029 edition updates.</p>
+        </details>
+        <details>
+          <summary>How do I receive the workbook after paying?</summary>
+          <p>Checkout is handled by Polar as merchant of record. Right after payment you get a receipt by email with your download link, and the <code>.xlsx</code> file is delivered digitally — no shipping, no waiting.</p>
+        </details>
+        <details>
+          <summary>Is there a refund?</summary>
+          <p>It's an instant digital download, so all sales are final once downloaded. If the file is defective or you didn't receive it, reply to your receipt within 14 days (or email <a href="mailto:novadive810@gmail.com">novadive810@gmail.com</a>) and we'll fix it or refund you. See the <a href="#refund">Refund Policy</a>.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="policies" aria-labelledby="policies-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Policies &amp; contact</span>
+        <h2 id="policies-title">Refund policy, disclaimer, terms, privacy and support</h2>
+        <p>The short, plain-language versions. Questions? Email <a href="mailto:novadive810@gmail.com">novadive810@gmail.com</a>.</p>
+      </div>
+      <div class="policies">
+        <article class="policy" id="refund">
+          <h3>Refund Policy <span class="tag">14 days</span></h3>
+          <p>Instant digital download — all sales are final once the file has been downloaded. If the file is defective, incomplete or you did not receive it, reply to your receipt within 14 days or email <a href="mailto:novadive810@gmail.com">novadive810@gmail.com</a> and we will fix the problem or issue a full refund.</p>
+        </article>
+        <article class="policy" id="disclaimer">
+          <h3>Disclaimer</h3>
+          <p>Not tax, legal or accounting advice. Solo Cashflow &amp; Tax Reserve 2027 is a bookkeeping and planning workbook. Tax rates, deductibility rules and VAT / sales-tax obligations differ by country and can change; the regional presets are illustrative starting points only. Confirm your own obligations with a qualified tax professional before relying on any figure.</p>
+        </article>
+        <article class="policy" id="terms">
+          <h3>Terms of sale <span class="tag">Summary</span></h3>
+          <p>Solo Cashflow &amp; Tax Reserve 2027 is a digital product delivered as an instant <code>.xlsx</code> download. Prices are shown in USD and charged as a one-time payment. Checkout is processed by Polar as merchant of record, so any sales tax or VAT on your purchase is collected and remitted by Polar.</p>
+          <p>Your licence depends on your tier: <strong>Solo</strong> — one business, one user; <strong>Pro</strong> — unlimited personal businesses and tax years, plus the 2028 edition update; <strong>Agency</strong> — commercial use for up to 10 client businesses or a team of up to 5, plus 2028 and 2029 edition updates.</p>
+          <p>The workbook is a bookkeeping and planning tool: it does not prepare, compute or file any tax return, and it comes with no guarantee of tax savings or filing outcomes.</p>
+        </article>
+        <article class="policy" id="privacy">
+          <h3>Privacy <span class="tag">Summary</span></h3>
+          <p>This website is a static page: it sets no cookies, runs no analytics and collects no personal data. When you buy, Polar collects your name and email address to process the payment, deliver your file and send your receipt — Polar's privacy policy applies to that processing. If you email <a href="mailto:novadive810@gmail.com">novadive810@gmail.com</a> for support, your address is used only to answer you. We do not sell or share personal data.</p>
+        </article>
+        <article class="policy" id="support">
+          <h3>Support &amp; contact</h3>
+          <p><strong>TableLab</strong> — support email: <a href="mailto:novadive810@gmail.com">novadive810@gmail.com</a></p>
+          <p>Questions about the workbook, your order or a licence tier? Email us. Priority support (Pro and Agency) replies within 2 business days.</p>
+        </article>
+        <article class="policy">
+          <h3>Merchant of record</h3>
+          <p>Sales tax / VAT on this purchase is collected and remitted by the platform (Polar) as merchant of record. Payments are processed by Polar using the checkout links on this page.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="#top"><span class="brand-dot" aria-hidden="true"></span>TableLab</a>
+        <p>Solo Cashflow &amp; Tax Reserve 2027 — Global Freelancer Edition. The multi-currency invoice, tax-reserve and P&amp;L workbook for freelancers and solo agencies.</p>
+        <p>Support: <a href="mailto:novadive810@gmail.com">novadive810@gmail.com</a></p>
+      </div>
+      <div>
+        <h4>Product</h4>
+        <ul>
+          <li><a href="#inside">What's inside</a></li>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#how">How it works</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Policies</h4>
+        <ul>
+          <li><a href="#refund">Refund Policy</a></li>
+          <li><a href="#disclaimer">Disclaimer</a></li>
+          <li><a href="#terms">Terms of sale</a></li>
+          <li><a href="#privacy">Privacy</a></li>
+          <li><a href="#support">Support</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 TableLab. All rights reserved.</p>
+      <p>Not tax, legal or accounting advice. Sales tax / VAT is collected and remitted by Polar as merchant of record.</p>
+    </div>
+    <p class="footer-disclaimer">Solo Cashflow &amp; Tax Reserve 2027 is a bookkeeping and planning workbook. Tax rates, deductibility rules and VAT / sales-tax obligations differ by country and can change; the regional presets are illustrative starting points only. Confirm your own obligations with a qualified tax professional before relying on any figure.</p>
+  </div>
+</footer>
+</body>
+</html>
